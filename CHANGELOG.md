@@ -1,3 +1,11 @@
+## [1.7.1](https://github.com/cracker2709/mindtheholegap/compare/v1.7.0...v1.7.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* **cv:** make contact actions text white ([20ecb3f](https://github.com/cracker2709/mindtheholegap/commit/20ecb3ffda7016b2963317ea59790bf307b66f57))
+* **ui:** improve playlist and button contrast ([25bfcd8](https://github.com/cracker2709/mindtheholegap/commit/25bfcd8fa56d3131ebea06aebb9cf4f9dd5798b6))
+
 # [1.7.0](https://github.com/cracker2709/mindtheholegap/compare/v1.6.0...v1.7.0) (2026-12-24)
 
 
