@@ -454,7 +454,18 @@ h1 {
     color: #ffffff;
 }
 
+#contact a:hover,
+#contact a:focus-visible,
+#contact a.btn:hover,
+#contact a.btn:focus-visible {
+    color: #ffffff;
+}
+
 #contact a.btn {
+    color: #ffffff;
+}
+
+.cv-page .cv-download {
     color: #ffffff;
 }
 
