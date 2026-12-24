@@ -10,17 +10,17 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
-<body data-theme="dark" class="bg-dark text-light">
-  <nav class="navbar navbar-expand-lg navbar-dark bg-secondary mb-4">
+<body data-theme="dark" class="cv-page">
+  <nav class="navbar navbar-expand-lg navbar-dark mb-4" aria-label="Navigation principale">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="#">CV</a>
+      <a class="navbar-brand fw-bold" href="cv" aria-label="Curriculum vitae">CV</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
         <ul class="navbar-nav">
           <li class="nav-item"><a class="nav-link" href="index">Accueil</a></li>
-          <li class="nav-item"><a class="nav-link active" href="cv">CV</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="cv">CV</a></li>
           <li class="nav-item"><a class="nav-link" href="music">Musiques</a></li>
         </ul>
       </div>
@@ -28,7 +28,7 @@
   </nav>
 
   <div class="container">
-    <div class="card bg-dark border-secondary text-light p-4 mb-4 text-center reveal">
+    <div class="card site-card p-4 mb-4 text-center reveal">
       <h1>Guillaume APCHAIN</h1>
       <p class="lead">DevOps Engineer — Cloud | CI/CD | IaC | Observability</p>
       <div class="mb-3">
@@ -39,16 +39,27 @@
 
     <div class="row">
       <div class="col-lg-8">
-        <div class="card bg-dark border-secondary text-light p-4 mb-4 reveal">
+        <div class="card site-card p-4 mb-4 reveal">
           <h2>À propos</h2>
           <p>Ingénieur DevOps passionné par l'automatisation, la fiabilité et la sécurité des plateformes. Expérience sur Azure/GCP, Kubernetes, Terraform, pipelines CI/CD et monitoring centralisé.</p>
         </div>
 
-        <div class="card bg-dark border-secondary text-light p-4 mb-4 reveal">
+        <div class="card site-card p-4 mb-4 reveal">
           <h2>Expérience</h2>
           <div class="mb-4">
-            <h3><img src="assets/images/logo-revolice.png" width="70"/> Revolice / Leroy Merlin France / Décathlon</h3>
-            <p class="text-info">Sep 2021 — </p>
+            <h3><img src="assets/images/logo-revolice.png" width="70" alt="Revolice"/> Décathlon — Public Network / CPE</h3>
+            <p class="text-info">Mission récente — En cours depuis Fev 2026</p>
+            <ul>
+              <li>Administration réseau public et sécurisation des flux dans un contexte GCP / AWS.</li>
+              <li>Mise en œuvre de configurations Cloudflare et de règles de pare-feu.</li>
+              <li>Développement d'API avec FastAPI et instrumentation OpenTelemetry.</li>
+              <li>Automatisation de l'infrastructure avec Terraform.</li>
+              <li>Pratique du Vibe Coding pour accélérer les développements et l'évolution des outils internes.</li>
+            </ul>
+          </div>
+          <div class="mb-4">
+            <h3><img src="assets/images/logo-revolice.png" width="70" alt="Revolice"/> Revolice / Leroy Merlin France / Décathlon</h3>
+            <p class="text-info">Sep 2021 — Oct 2025</p>
             <ul>
               <li>Déploiement de la solution éditeur sur un parc VMWare avec Ansible.</li>
               <li>Implémentation d'une API python avec MongoDB / Hashicorp Vault pour la génération de l'inventaire Ansible.</li>
@@ -59,7 +70,7 @@
             </ul>
           </div>
           <div class="mb-4">
-            <h3><img src="assets/images/Logo_Umanis_Beyond_Technology.png" width="90"/> Umanis / Auchan Retail International</h3>
+            <h3><img src="assets/images/Logo_Umanis_Beyond_Technology.png" width="90" alt="Umanis"/> Umanis / Auchan Retail International</h3>
             <p class="text-info">Oct 2019 — Sep 2021</p>
             <ul>
               <li>Automatisation des déploiements dans AKS avec la CICD Gitlab.</li>
@@ -68,7 +79,7 @@
             </ul>
           </div>
           <div>
-            <h3><img src="assets/images/Logo_Worldline.png" width="70"/> Worldline</h3>
+            <h3><img src="assets/images/Logo_Worldline.png" width="70" alt="Worldline"/> Worldline</h3>
             <p class="text-info">Jan 2005 — Oct 2019</p>
             <ul>
               <li>Développements Java pour les messageries Orange et de santé.</li>
@@ -78,22 +89,22 @@
           </div>
         </div>
 
-        <div class="card bg-dark border-secondary text-light p-4 mb-4 reveal">
+        <div class="card site-card p-4 mb-4 reveal">
           <h2>Formation</h2>
           <p>Master Informatique — École 3IL (2001–2004)</p>
         </div>
       </div>
 
       <div class="col-lg-4 reveal">
-        <div class="card bg-dark border-secondary text-light p-4 mb-4" id="contact">
+        <div class="card site-card p-4 mb-4" id="contact">
           <h2>Contact</h2>
           <p>Email : <a href="mailto:guillaume.apchain@revolice.com" class="text-info">guillaume.apchain@revolice.com</a></p>
           <p>Localisation : Lille, France</p>
-          <p><a href="https://github.com/cracker2709" target="_blank" class="btn btn-outline-light btn-sm me-2">GitHub</a>
-             <a href="https://www.linkedin.com/in/guillaume-apchain-aa17506/" target="_blank" class="btn btn-outline-info btn-sm">LinkedIn</a></p>
+          <p><a href="https://github.com/cracker2709" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm me-2">GitHub</a>
+             <a href="https://www.linkedin.com/in/guillaume-apchain-aa17506/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">LinkedIn</a></p>
         </div>
 
-        <div class="card bg-dark border-secondary text-light p-4 mb-4 reveal">
+        <div class="card site-card p-4 mb-4 reveal">
           <h2>Compétences</h2>
           <p><strong>Cloud :</strong> GCP, Azure, Kubernetes, Helm, Jenkins, Terraform, Docker, Ansible</p>
           <p><strong>Monitoring :</strong> Prometheus, Grafana, ELK</p>
@@ -101,20 +112,20 @@
           <p><strong>Autres :</strong> Linux, Microservices</p>
         </div>
 
-        <div class="card bg-dark border-secondary text-light p-4 mb-4 reveal">
+        <div class="card site-card p-4 mb-4 reveal">
           <h2>Certifications</h2>
-          <h1>Linux Foundation</h1>
+          <h3>Linux Foundation</h3>
           <p>LFS158: Introduction to Kubernetes</p>
           <p>Linux for Cloud Technicians Essentials LFS203</p>
           <p>SC102: Source Control Management with Git</p>
           <p>Introduction to Cilium LFS146</p>
           <p>Kubernetes for Developers LFD259</p>
           <br/>
-          <h1>Anglais</h1>
+          <h3>Anglais</h3>
           <p>TOEIC</p>
         </div>
 
-        <div class="card bg-dark border-secondary text-light p-4 reveal">
+        <div class="card site-card p-4 reveal">
           <h2>Langues</h2>
           <p>Français (natif), Anglais (courant), Allemand (notions), Néerlandais (notions), Portugais (notions)</p>
         </div>

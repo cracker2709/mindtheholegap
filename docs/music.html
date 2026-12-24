@@ -10,10 +10,10 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
-<body data-theme="dark" class="bg-dark text-light">
-  <nav class="navbar navbar-expand-lg navbar-dark bg-secondary mb-4">
+<body data-theme="dark">
+  <nav class="navbar navbar-expand-lg navbar-dark mb-4" aria-label="Navigation principale">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="#">Musiques</a>
+      <a class="navbar-brand fw-bold" href="music" aria-label="Page musiques">Musiques</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -21,7 +21,7 @@
         <ul class="navbar-nav">
           <li class="nav-item"><a class="nav-link" href="index">Accueil</a></li>
           <li class="nav-item"><a class="nav-link" href="cv">CV</a></li>
-          <li class="nav-item"><a class="nav-link active" href="music">Musiques</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="music">Musiques</a></li>
         </ul>
       </div>
     </div>
@@ -35,16 +35,15 @@
 
   <!-- Links above the carousel -->
   <div class="text-center mb-3">
-    <div class="card bg-dark border-secondary text-light text-center p-4 mb-4">
+    <div class="card site-card text-center p-4 mb-4">
       <h1>Playlists des Samplers</h1>
       <p>Playlists basées sur les samplers des magazines de musique des années 1990 et 2000.</p>
       <div class="d-flex flex-wrap justify-content-center gap-2 mt-3">
-        <a href="#" class="btn btn-primary me-2" data-bs-target="#carouselSamplers" data-bs-slide-to="0">Rock Sound</a>
-        <a href="#" class="btn btn-primary me-2" data-bs-target="#carouselSamplers" data-bs-slide-to="1">Rock One</a>
-        <a href="#" class="btn btn-primary me-2" data-bs-target="#carouselSamplers" data-bs-slide-to="2">D-Side</a>
-        <a href="#" class="btn btn-primary me-2" data-bs-target="#carouselSamplers" data-bs-slide-to="3">TRAX</a>
-        <a href="#" class="btn btn-primary me-2" data-bs-target="#carouselSamplers" data-bs-slide-to="4">Dance
-          Attitude</a>
+        <button type="button" class="btn playlist-button" data-bs-target="#carouselSamplers" data-bs-slide-to="0">Rock Sound</button>
+        <button type="button" class="btn playlist-button" data-bs-target="#carouselSamplers" data-bs-slide-to="1">Rock One</button>
+        <button type="button" class="btn playlist-button" data-bs-target="#carouselSamplers" data-bs-slide-to="2">D-Side</button>
+        <button type="button" class="btn playlist-button" data-bs-target="#carouselSamplers" data-bs-slide-to="3">TRAX</button>
+        <button type="button" class="btn playlist-button" data-bs-target="#carouselSamplers" data-bs-slide-to="4">Dance Attitude</button>
       </div>
     </div>
   </div>
