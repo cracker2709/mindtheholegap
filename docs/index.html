@@ -11,15 +11,15 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
-<body data-theme="dark" class="bg-dark text-light">
-  <nav class="navbar navbar-expand-lg navbar-dark bg-secondary mb-4 reveal">
+<body data-theme="dark">
+  <nav class="navbar navbar-expand-lg navbar-dark mb-4 reveal" aria-label="Navigation principale">
     <div class="container">
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
         <ul class="navbar-nav">
-          <li class="nav-item"><a class="nav-link active" href="index">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index">Accueil</a></li>
           <li class="nav-item"><a class="nav-link" href="cv">CV</a></li>
           <li class="nav-item"><a class="nav-link" href="music">Musiques</a></li>
         </ul>
@@ -28,28 +28,44 @@
   </nav>
 
   <div class="container">
-    <div class="card bg-dark border-secondary text-light p-4 mb-4 reveal">
-      <div class="d-flex flex-column flex-md-row align-items-center">
-        <img src="assets/images/home.jpg" class="rounded-circle img-fluid mb-3 mb-md-0" width="150"
-          alt="Photo de Guillaume">
-        <div class="ms-md-4">
-          <h1 class="fw-bold">Guillaume APCHAIN</h1>
-          <p>Ingénieur DevOps passionné par l'automatisation, la fiabilité et la sécurité des plateformes.</p>
-          <p>Passionné de musique, j’ai créé plusieurs playlists regroupant des titres issus des samplers des années
-            1990 / 2000.</p>
+    <main>
+      <section class="card site-card profile-hero mb-4 reveal" aria-labelledby="profile-name">
+        <div class="d-flex flex-column flex-md-row align-items-center">
+          <img src="assets/images/home.jpg" class="profile-photo rounded-circle img-fluid mb-3 mb-md-0" width="180"
+            alt="Portrait de Guillaume Apchain">
+          <div class="ms-md-4">
+            <p class="eyebrow">DevOps Engineer</p>
+            <h1 id="profile-name" class="profile-name">Guillaume <span>APCHAIN</span></h1>
+            <p class="profile-summary">Ingénieur DevOps passionné par l’automatisation, la fiabilité et la sécurité des plateformes.</p>
+            <div class="profile-tags" aria-label="Domaines d'expertise">
+              <span>Cloud</span>
+              <span>CI/CD</span>
+              <span>Infrastructure as Code</span>
+              <span>Observabilité</span>
+            </div>
+          </div>
         </div>
-      </div>
-    </div>
+      </section>
 
-    <div class="card bg-dark border-secondary text-light p-4 reveal">
-      <h2>Contact</h2>
-      <p>Email : <a href="mailto:guillaume.apchain@gmail.com" class="text-info">guillaume.apchain@gmail.com</a></p>
-      <p>Localisation : Lille, France</p>
-      <p><a href="https://github.com/cracker2709" target="_blank" class="btn btn-outline-light btn-sm me-2">GitHub</a>
-        <a href="https://www.linkedin.com/in/guillaume-apchain-aa17506/" target="_blank"
-          class="btn btn-outline-info btn-sm">LinkedIn</a>
-      </p>
-    </div>
+      <div class="profile-grid">
+        <section class="card site-card reveal" aria-labelledby="music-title">
+          <h2 id="music-title">Musique & découvertes</h2>
+          <p>Des playlists construites autour des samplers des années 1990 / 2000 : rock, metal, darkwave, electronique et dance.</p>
+          <a href="music" class="btn btn-outline-light btn-sm mt-3">Explorer les playlists</a>
+        </section>
+
+        <section class="card site-card reveal" aria-labelledby="contact-title">
+          <h2 id="contact-title">Contact</h2>
+          <p>Email : <a href="mailto:guillaume.apchain@gmail.com">guillaume.apchain@gmail.com</a></p>
+          <p>Localisation : Lille, France</p>
+          <div class="profile-actions mt-3">
+            <a href="cv" class="btn btn-primary btn-sm">Voir le CV</a>
+            <a href="https://github.com/cracker2709" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">GitHub</a>
+            <a href="https://www.linkedin.com/in/guillaume-apchain-aa17506/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">LinkedIn</a>
+          </div>
+        </section>
+      </div>
+    </main>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
