@@ -1,3 +1,10 @@
+# [1.7.0](https://github.com/cracker2709/mindtheholegap/compare/v1.6.0...v1.7.0) (2026-12-24)
+
+
+### Features
+
+* update CV and music pages with improved layout and accessibility ([b096d76](https://github.com/cracker2709/mindtheholegap/commit/b096d765de74cee14c624bde4bc85382367df82e))
+
 # [1.6.0](https://github.com/cracker2709/mindtheholegap/compare/v1.5.0...v1.6.0) (2026-04-18)
 
 
