@@ -357,6 +357,19 @@ h1 {
     min-width: 0;
 }
 
+.playlist-title {
+    color: var(--accent-hover);
+    text-align: center;
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    letter-spacing: -0.03em;
+    margin-bottom: 12px;
+}
+
+.playlist-description {
+    margin-inline: auto;
+    text-align: center;
+}
+
 .profile-hero {
     padding: clamp(32px, 6vw, 64px);
 }
@@ -467,6 +480,28 @@ h1 {
 
 .cv-page .cv-download {
     color: #ffffff;
+}
+
+.cv-page .card a.btn,
+.playlist-button,
+.playlist-button.active {
+    color: #ffffff;
+    background: #0753a1;
+}
+
+.cv-page .card a.btn:hover,
+.cv-page .card a.btn:focus-visible,
+.cv-page .card a.btn:active,
+.playlist-button:hover,
+.playlist-button:focus-visible,
+.playlist-button:active,
+.playlist-button.active:hover {
+    color: #ffffff;
+    background: #06437f;
+}
+
+.playlist-button.active {
+    border-color: #ffffff;
 }
 
 @media (max-width: 880px) {
