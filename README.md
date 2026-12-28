@@ -57,6 +57,17 @@ npx wrangler dev
 npx wrangler deploy
 ```
 
+## Versions et releases
+
+Release Please prépare les versions à partir des commits fusionnés dans `main` :
+
+- `feat:` déclenche une version mineure.
+- `fix:` déclenche une version corrective.
+- `BREAKING CHANGE:` dans le corps du commit signale une version majeure.
+
+Release Please ouvre une PR de release avec la version et le changelog. La fusion
+de cette PR publie la release.
+
 ## Structure du projet
 
 ```text
