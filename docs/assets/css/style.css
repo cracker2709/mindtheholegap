@@ -52,6 +52,11 @@ h2 {
     letter-spacing: -0.02em;
 }
 
+#music-title,
+#contact-title {
+    color: var(--accent-hover);
+}
+
 p {
     margin: 0;
     color: var(--muted);
@@ -99,6 +104,14 @@ img.rounded-circle:hover {
 }
 .spotify-embed {
   border-radius: 12px;
+}
+
+.carousel-item .img-fluid {
+    width: 400px;
+    max-width: 100%;
+    height: clamp(160px, 30vw, 240px);
+    object-fit: contain;
+    object-position: center top;
 }
 
 .navbar {
@@ -241,6 +254,12 @@ img.rounded-circle:hover {
 
 .profile-grid .btn {
     color: #ffffff;
+}
+
+.profile-grid .profile-actions .btn {
+    color: #79b6ff;
+    background: var(--card);
+    border-color: #79b6ff;
 }
 
 .cv-page .card,
