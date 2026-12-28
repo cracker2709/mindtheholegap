@@ -60,7 +60,7 @@
       <div class="carousel-inner">
         <div class="carousel-item active" data-bs-target="#carouselSamplers">
           <div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-4">
-            <img src="assets/images/rock-sound.png" class="img-fluid rounded mb-3 mb-md-0" alt="Rock Sound" width="400">
+            <img src="assets/images/rock-sound.png" class="img-fluid rounded mb-3 mb-md-0" alt="Rock Sound" width="400" height="67">
             <div class="text-start">
               <p>Ce magazine de musique rock a été publié de 1992 à 2007. Il couvrait divers genres de rock, y compris
                 le punk, le metal, l'alternative et l'indie. Merci / Bedank Zenial via <a href="https://www.zenial.nl/html/variourf.htm">Various - Rock Sound Magazine (FR)</a> pour m'avoir donné une belle base pour contruire la playlist !
@@ -82,7 +82,7 @@
         </div>
         <div class="carousel-item" data-bs-target="#carouselSamplers">
           <div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-4">
-            <img src="assets/images/rock-one.png" class="img-fluid rounded mb-3" alt="Rock One" width="400">
+            <img src="assets/images/rock-one.png" class="img-fluid rounded mb-3" alt="Rock One" width="400" height="201" loading="lazy" decoding="async">
             <div class="text-start">
               <p>Rock One était un magazine de musique rock publié en France dans les années 1990 et 2000. Il se
                 concentrait
@@ -93,7 +93,7 @@
                 une
                 presse !</p>
               <iframe class="spotify-embed"
-                src="https://open.spotify.com/embed/playlist/245Wiv5DbETxUKQBkw7E97?utm_source=generator" width="100%"
+              data-src="https://open.spotify.com/embed/playlist/245Wiv5DbETxUKQBkw7E97?utm_source=generator" width="100%"
                 height="152" frameBorder="0" allowfullscreen=""
                 allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                 loading="lazy"></iframe>
@@ -102,7 +102,7 @@
         </div>
       <div class="carousel-item" data-bs-target="#carouselSamplers">
         <div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-4">
-          <img src="assets/images/dside.png" class="img-fluid rounded mb-3" alt="D-Side" width="400">
+          <img src="assets/images/dside.png" class="img-fluid rounded mb-3" alt="D-Side" width="400" height="213" loading="lazy" decoding="async">
           <div class="text-start">
             <p>D-Side est un magazine bimestriel de 100 pages fondé en octobre 2000 à la suite de la
               scission de la rédaction du magazine Elegy et traitant de la culture underground et de la musique
@@ -119,7 +119,7 @@
               mais j'ai moins accroché à ce dernier.</p>
             <br />
             <iframe class="spotify-embed"
-              src="https://open.spotify.com/embed/playlist/2WAyNGxJlaBwdzvEqJTRjf?utm_source=generator" width="100%"
+              data-src="https://open.spotify.com/embed/playlist/2WAyNGxJlaBwdzvEqJTRjf?utm_source=generator" width="100%"
               height="152" frameBorder="0" allowfullscreen=""
               allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
               loading="lazy"></iframe>
@@ -128,7 +128,7 @@
       </div>
       <div class="carousel-item" data-bs-target="#carouselSamplers">
         <div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-4">
-          <img src="assets/images/trax.png" class="img-fluid rounded mb-3" alt="trax" width="400">
+          <img src="assets/images/trax.png" class="img-fluid rounded mb-3" alt="TRAX" width="400" height="245" loading="lazy" decoding="async">
           <div class="text-start">
             <p>Trax Magazine, ou simplement Trax, est un magazine mensuel français, créé en 1997,
               consacré à la musique électronique et aux cultures qui l'entourent. Le magazine et son site ont fermé en
@@ -138,7 +138,7 @@
               découvrir des styles moins connus et plus underground. J'ai découvert ce magazine en 2006.</p>
             <br />
             <iframe class="spotify-embed"
-              src="https://open.spotify.com/embed/playlist/3wKAl97nAZ1dfCJnwpoz74?utm_source=generator" width="100%"
+              data-src="https://open.spotify.com/embed/playlist/3wKAl97nAZ1dfCJnwpoz74?utm_source=generator" width="100%"
               height="152" frameBorder="0" allowfullscreen=""
               allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
               loading="lazy"></iframe>
@@ -147,7 +147,7 @@
       </div>
     <div class="carousel-item" data-bs-target="#carouselSamplers">
       <div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-4">
-        <img src="assets/images/dance-attitude.png" class="img-fluid rounded mb-3" alt="dance-attitude" width="400">
+        <img src="assets/images/dance-attitude.png" class="img-fluid rounded mb-3" alt="Dance Attitude" width="400" height="378" loading="lazy" decoding="async">
         <div class="text-start">
           <p>Dance Attitude est un magazine français consacré à la musique dance et électronique
             (principalement eurodance qui a fortement marqué cette décénie), publié dans les années 1990 et 2000. Il
@@ -161,7 +161,7 @@
             derniers numéros qui ne collaient plus à l'essentiel de la musique dance.</p>
           <br />
           <iframe class="spotify-embed"
-            src="https://open.spotify.com/embed/playlist/5ZFtSFxBfVb3HT8El8d9Hu?utm_source=generator" width="100%"
+            data-src="https://open.spotify.com/embed/playlist/5ZFtSFxBfVb3HT8El8d9Hu?utm_source=generator" width="100%"
             height="152" frameBorder="0" allowfullscreen=""
             allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
         </div>
@@ -184,16 +184,19 @@
     document.addEventListener('DOMContentLoaded', () => {
       const carousel = document.querySelector('#carouselSamplers');
       const links = document.querySelectorAll('[data-bs-slide-to]');
-      const bsCarousel = bootstrap.Carousel.getOrCreateInstance(carousel);
 
-      // Highlight the active button when the carousel changes
       carousel.addEventListener('slid.bs.carousel', e => {
         links.forEach(link => link.classList.remove('active'));
         const activeLink = document.querySelector(`[data-bs-slide-to="${e.to}"]`);
         if (activeLink) activeLink.classList.add('active');
+
+        const iframe = carousel.querySelector('.carousel-item.active iframe[data-src]');
+        if (iframe) {
+          iframe.src = iframe.dataset.src;
+          iframe.removeAttribute('data-src');
+        }
       });
 
-      // Optionally mark the first one as active initially
       links[0].classList.add('active');
     });
   </script>
