@@ -12,7 +12,7 @@
 </head>
 
 <body data-theme="dark">
-  <nav class="navbar navbar-expand-lg navbar-dark mb-4 reveal" aria-label="Navigation principale">
+  <nav class="navbar navbar-expand-lg navbar-dark mb-4" aria-label="Navigation principale">
     <div class="container">
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
         <span class="navbar-toggler-icon"></span>
@@ -29,9 +29,10 @@
 
   <div class="container">
     <main>
-      <section class="card site-card profile-hero mb-4 reveal" aria-labelledby="profile-name">
+      <section class="card site-card profile-hero mb-4" aria-labelledby="profile-name">
         <div class="d-flex flex-column flex-md-row align-items-center">
-          <img src="assets/images/home.jpg" class="profile-photo rounded-circle img-fluid mb-3 mb-md-0" width="180"
+          <img src="assets/images/home-optimized.jpg" class="profile-photo rounded-circle img-fluid mb-3 mb-md-0" width="800" height="761"
+            fetchpriority="high"
             alt="Portrait de Guillaume Apchain">
           <div class="ms-md-4">
             <p class="eyebrow">DevOps Engineer</p>
@@ -48,13 +49,13 @@
       </section>
 
       <div class="profile-grid">
-        <section class="card site-card reveal" aria-labelledby="music-title">
+        <section class="card site-card" aria-labelledby="music-title">
           <h2 id="music-title">Musique & découvertes</h2>
           <p>Des playlists construites autour des samplers des années 1990 / 2000 : rock, metal, darkwave, electronique et dance.</p>
           <a href="music" class="btn btn-outline-light btn-sm mt-3">Explorer les playlists</a>
         </section>
 
-        <section class="card site-card reveal" aria-labelledby="contact-title">
+        <section class="card site-card" aria-labelledby="contact-title">
           <h2 id="contact-title">Contact</h2>
           <p>Email : <a href="mailto:guillaume.apchain@gmail.com">guillaume.apchain@gmail.com</a></p>
           <p>Localisation : Lille, France</p>
@@ -69,24 +70,6 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const reveals = document.querySelectorAll(".reveal");
-
-      const revealOnScroll = () => {
-        const triggerBottom = window.innerHeight * 0.85;
-        reveals.forEach(el => {
-          const boxTop = el.getBoundingClientRect().top;
-          if (boxTop < triggerBottom) {
-            el.classList.add("active");
-          }
-        });
-      };
-
-      window.addEventListener("scroll", revealOnScroll);
-      revealOnScroll(); // Trigger on load
-    });
-  </script>
 </body>
 
 </html>
