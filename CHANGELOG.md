@@ -5,6 +5,13 @@
 
 * **ui:** add Spotify profile link and style enhancements ([c7d49ab](https://github.com/cracker2709/mindtheholegap/commit/c7d49abf7d5824b19696eca14830269fb06a184a))
 
+## [1.9.0](https://github.com/cracker2709/mindtheholegap/compare/v1.8.0...v1.9.0) (2026-12-28)
+
+
+### Features
+
+* **release:** document release process ([652e6fe](https://github.com/cracker2709/mindtheholegap/commit/652e6fe83fdf11dfcef9ad1ba66f1385a72f4827))
+
 ## [1.7.1](https://github.com/cracker2709/mindtheholegap/compare/v1.7.0...v1.7.1) (2026-12-24)
 
 
